@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "mongoose": "^8.19.3",
+    "node": "^25.2.0",
+    "nodemon": "^3.1.11"
+  },
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mainfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon mainfile.js"
+     
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
